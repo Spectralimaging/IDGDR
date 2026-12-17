@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Status](https://img.shields.io/badge/Status-Under%20Construction-orange.svg)
 
-> 🚧 **Under Construction:** This repository is the official open-source project page for **"Physics-Informed Cross-Modal Synergy: Difference-Guided Dehazing and Hierarchical Reconstruction for Visibility Restoration"**. The source code, configuration files, and the **HVN-IHaze** dataset are currently being organized and will be released soon.
+> 🚧 **Under Construction:** This repository is the official open-source project page for **"Physics-Informed Cross-Modal Synergy: Difference-Guided Dehazing and Hierarchical Reconstruction for Visibility Restoration"**. This project is currently under construction, and related resources (including source code, configuration files, pre-trained weights, and the **HVN-IHaze** dataset) will be updated soon.
 
 ---
 
